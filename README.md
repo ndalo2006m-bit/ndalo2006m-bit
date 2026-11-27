@@ -1,16 +1,38 @@
-## Hi there 👋
+# Ndalo Mngxuma 
 
-<!--
-**ndalo2006m-bit/ndalo2006m-bit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**`Data Analyst | Business Systems`**
 
-Here are some ideas to get you started:
+## About Me
+- Use SQL Server to clean, query and analyse datasets.
+- Create Power BI dashboards to visualise data and communicate findings.
+- Explore customer behaviour, purchasing patterns and business performance through data analysis.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+<h3>Languages and Tools</h3>
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=github" width="55" alt="GitHub"/>
+  <img src="https://img.icons8.com/color/96/microsoft-sql-server.png" width="55" alt="SQL Server"/>
+  <img src="https://raw.githubusercontent.com/microsoft/PowerBI-Icons/main/SVG/Power-BI.svg" width="55" alt="Power BI"/>
+</p>
+
+
+**SQL** · **Data Analysis** · **Business Intelligence**
+       
+
+## Projects
+### SunVolt - Solar Customer Analytics 
+SQL Server | Power BI
+
+### SQL Projects
+Fundamentals | Retail | NULL | Date | CASE | Aggregates 
+- Six existing learning repositories 
+
+## Find my work
+Github repositories | Project documentation 
+
+## Find Me
+
+
+
+
