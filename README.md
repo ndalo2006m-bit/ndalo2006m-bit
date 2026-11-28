@@ -32,7 +32,11 @@ Fundamentals | Retail | NULL | Date | CASE | Aggregates
 Github repositories | Project documentation 
 
 ## Find Me
+<a href="https://github.com/ndalo2006m-bit" target="_blank">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a
 
+[LinkedIn](https://www.linkedin.com/in/ndalo-mngxuma-67217b340/)
 
 
 
